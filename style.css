@@ -1,0 +1,145 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing:border-box;
+}
+body{
+  background-image: url(./zodiac-symbols-sacred-temple-backdrop-astrology-alchemy-magic-sorcery-crystals-enigmatic-structure_285885-3305.avif);
+  
+}
+.container{
+  width:50%;
+  height:auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+h1{
+  text-align: center;
+  color: rgb(244, 248, 250);
+  font-size: 60px;
+  margin-top: 20px;
+  background-color: rgba(71, 162, 218, 0.537);
+  border-radius: 10px;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bolder;
+}
+h1 {
+  opacity: 0;
+  animation: fadeIn 3s forwards; /* Apply the fadeIn animation */
+}
+
+/* Define the fadeIn animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0; /* Start at fully transparent */
+  }
+  100% {
+    opacity: 1; /* End at fully visible */
+  }
+}
+.Astro{
+  width:60%;
+  height: 80vh;
+  color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+label{
+  font-size:20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bolder;
+  display:flex;
+  justify-content:space-between;
+  margin-top: 20px;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+}
+input{
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+  background-color: rgba(125, 224, 231, 0.436);
+  color: aliceblue;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+}
+button{
+  width: 80%;
+  height: 40px;
+  background-color: rgb(15, 121, 171);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  margin-left: 10%;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: bolder;
+  font-size: 15px;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+}
+button:hover{
+  background-color: rgb(38, 73, 232);
+  transition: all 0.2s;
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.pic{
+  display: flex;
+  justify-content:center;
+  align-items:center;
+}
+.pic{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  margin-top: 20px;
+  background-image: url(./1_mS-0_ctofNOb7BsZrkdy6w.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-style: solid black;
+  animation: rotateBox 8s infinite linear; /* Apply continuous rotation */
+}
+
+/* Corrected keyframes name */
+@keyframes rotateBox {
+  0% {
+    transform: rotate(0deg); /* Start at 0 degrees */
+  }
+  100% {
+    transform: rotate(360deg); /* Rotate to 360 degrees */
+  }
+}
+/* Apply the animation to the box */
+#result {
+  position: fixed;
+  bottom: 20px;
+  left:50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 200px;
+  border-radius: 10px;
+ background-color: rgba(35, 34, 34, 0.79);
+  font-size: 15px;
+  color: rgb(254, 250, 250);
+  font-weight: bolder;
+  font-family:'Courier New', Courier, monospace;
+  text-align: center;
+  padding: 10px;
+  overflow: scroll;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+}
+
+
+
+
+
+
+  

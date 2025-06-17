@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="Astro">
+            <h1>Astrology Insights</h1>
+            <form>
+              <label for="Name"> First Name</label> 
+              <input type="text" id="Name" name="fname" required>
+              <label for="Name"> Last Name</label>
+              <input type="text" id="LastName" name="lname" required>
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+                <label for="time">Time of Birth</label>
+                <input type="time" id="time" name="time" required>
+                <label for="place">Place of Birth</label>
+                <input type="text" id="place" name="place" required>
+                <button id="button">Get Insights</button>
+            </form>
+            <!-- <div class="result" id="result"></div> -->
+        </div>
+        <div class="pic">
+        </div>
+        <!-- <div class="result" id="result"></div> -->
+    </div>
+    <div  id="result"></div>
+    <script src="./node.js"></script>
+</body>
+</html>
